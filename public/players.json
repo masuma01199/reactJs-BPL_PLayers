@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All_Rounder",
+    "rating": 8.7,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Slow Left_arm Orthodox",
+    "price_bdt": 72500000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": 7.9,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Right_arm Offbreak",
+    "price_bdt": 54800000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All_Rounder",
+    "rating": 9.3,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Fast",
+    "price_bdt": 88400000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Faf du Plessis",
+    "player_country": "South Africa",
+    "playing_role": "Batsman",
+    "rating": 8.2,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Legbreak",
+    "price_bdt": 76300000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.8,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Left_arm Fast_Medium",
+    "price_bdt": 69200000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Babar Azam",
+    "player_country": "Pakistan",
+    "playing_role": "Batsman",
+    "rating": 9.1,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Offbreak",
+    "price_bdt": 91500000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "Bowler",
+    "rating": 9.4,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Legbreak",
+    "price_bdt": 97800000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "David Miller",
+    "player_country": "South Africa",
+    "playing_role": "Batsman",
+    "rating": 7.8,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Right_arm Offbreak",
+    "price_bdt": 60400000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Liton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper_Batsman",
+    "rating": 8.5,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Offbreak",
+    "price_bdt": 57100000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Sunil Narine",
+    "player_country": "West Indies",
+    "playing_role": "All_Rounder",
+    "rating": 8.9,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Right_arm Offbreak",
+    "price_bdt": 83600000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Quinton de Kock",
+    "player_country": "South Africa",
+    "playing_role": "Wicketkeeper_Batsman",
+    "rating": 9.0,
+    "batting_style": "Left_hand Bat",
+    "bowling_style": "Right_arm Medium",
+    "price_bdt": 90200000
+  },
+  {
+    "player_image": "https://i.ibb.co.com/0RP78cdH/1696748634550-Shakib-Al-Hasan.webp",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 7.6,
+    "batting_style": "Right_hand Bat",
+    "bowling_style": "Right_arm Fast",
+    "price_bdt": 53300000
+  }
+]
